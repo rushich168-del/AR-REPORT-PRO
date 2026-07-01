@@ -1,0 +1,17 @@
+# Generated reports
+Output/*
+!Output/.gitkeep
+
+# Runtime logs
+Logs/*
+!Logs/.gitkeep
+
+# Office temporary lock files
+~$*
+
+# Backup files
+*.bak
+
+# Local Word macro/template binaries
+*.docm
+
