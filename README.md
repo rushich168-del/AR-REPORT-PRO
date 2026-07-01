@@ -4,6 +4,19 @@ AR-REPORT-PRO is a Word VBA automation product from AaryaRushi Automation Labs f
 
 Version: `v1.0-beta`
 
+## Latest Test Result
+
+```text
+Result: PASS
+Version: v1.0-beta
+Entry macro: GenerateStudentReports
+Output: DOCX + PDF
+Students processed: 5
+DOCX generated: 5
+PDF generated: 5
+Failed reports: 0
+```
+
 ## Product Family
 
 Completed products:
@@ -106,4 +119,3 @@ ProductName = AR-REPORT-PRO
 Version = v1.0-beta
 BuildDate = 2026-07-02
 ```
-
